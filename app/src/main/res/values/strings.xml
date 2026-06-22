@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">ICODE SLIX2 Provisioner</string>
+    <string name="tab_provision">Provision</string>
+    <string name="tab_recovery">Recovery</string>
+    <string name="clear_log">Clear log</string>
+    <string name="status_idle_provision">Hold an ICODE SLIX2 tag to write blocks, set keys and lock</string>
+    <string name="status_idle_recovery">Hold a provisioned (not yet fuse-locked) tag to reset keys to default</string>
+    <string name="status_working">Working… keep the tag still on the phone</string>
+    <string name="status_success">✓ Success</string>
+    <string name="status_fail">✗ Failed — see log</string>
+    <string name="no_nfc">NFC is not available on this device</string>
+</resources>
